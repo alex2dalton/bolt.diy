@@ -1,3 +1,35 @@
+# Fanny Tapia — Real Estate Broker Landing Page
+
+Static, responsive landing page with SEO meta and JSON‑LD. Contact CTA uses the provided phone number.
+
+## Preview locally
+
+Using Python 3:
+
+```bash
+cd /workspace
+python3 -m http.server 8080
+# Open http://localhost:8080
+```
+
+Or with Node (if installed):
+
+```bash
+npx --yes serve@14 . --listen 8080
+# Open http://localhost:8080
+```
+
+## Edit
+
+- Update copy in `index.html`
+- Styling in `styles.css`
+- Replace `og-image.png` with a branded image if desired
+
+## Notes
+
+- Phone: +1 321 365 3049
+- A Dubai number was not publicly found at build time. The page invites users to coordinate a Dubai‑based callback if needed.
+
 # bolt.diy (Previously oTToDev)
 
 [![bolt.diy: AI-Powered Full-Stack Web Development in the Browser](./public/social_preview_index.jpg)](https://bolt.diy)
